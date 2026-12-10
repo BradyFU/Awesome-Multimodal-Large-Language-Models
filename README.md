@@ -464,6 +464,7 @@ CVPR 2025, [Paper](https://arxiv.org/pdf/2405.21075.pdf), [Project](https://vide
 ## LLM-Aided Visual Reasoning
 |  Title  |   Venue  |   Date   |   Code   |   Demo   |
 |:--------|:--------:|:--------:|:--------:|:--------:|
+| ![Star](https://img.shields.io/github/stars/tmlr-group/Spatial-Harness.svg?style=social&label=Star) <br> [**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**](https://arxiv.org/pdf/2611.11344) <br> | NeurIPS 2026 | 2026-11-08 | [Github](https://github.com/tmlr-group/Spatial-Harness) | [Project](https://spatial-harness.github.io/) |
 | [**Reasoning with Image Generation**](https://arxiv.org/pdf/2609.16409) | arXiv | 2026-09-14 | - | - |
 | ![Star](https://img.shields.io/github/stars/yhy-2000/VideoDeepResearch.svg?style=social&label=Star) <br> [**VideoDeepResearch: Long Video Understanding With Agentic Tool Using**](https://arxiv.org/pdf/2506.10821) <br> | arXiv | 2025-06-12 | [Github](https://github.com/yhy-2000/VideoDeepResearch) | Local Demo |
 | ![Star](https://img.shields.io/github/stars/LaVi-Lab/Visual-Table.svg?style=social&label=Star) <br> [**Beyond Embeddings: The Promise of Visual Table in Multi-Modal Models**](https://arxiv.org/pdf/2403.18252.pdf) <br> | arXiv | 2024-03-27 | [Github](https://github.com/LaVi-Lab/Visual-Table) | - |
