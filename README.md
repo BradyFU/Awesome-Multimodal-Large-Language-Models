@@ -84,6 +84,11 @@ CVPR 2025, [Paper](https://arxiv.org/pdf/2405.21075.pdf), [Project](https://vide
 ## Multimodal Instruction Tuning (& Latest Works)
 |  Title  |   Venue  |   Date   |   Code   |   Demo   |
 |:--------|:--------:|:--------:|:--------:|:--------:|
+| [**Introducing GPT‑6.3 Astra**](https://openai.com/index/introducing-gpt-6-3-astra/) | Blog | 2026-12-13 | - | - |
+| [**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://arxiv.org/pdf/2612.11484) | MiniMax | 2026-12-07 | - | - |
+| [**Introducing Gemini 4 Live and Gemini 4 Live Translate**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | Blog | 2026-12-02 | - | - |
+| [**GLM-5.4: Toward Generalized Coding with Our First Loop Transformer**](https://z.ai/blog/glm-5.4) | Blog | 2026-11-23 | - | - |
+| [**Qwen4-Max: Your New Teammate Has Arrived**](https://qwen.ai/blog?id=qwen4-max) | Blog | 2026-11-16 | - | - |
 | [**Gemini 4 Carbon: our next frontier model**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | Blog | 2026-10-28 | - | - |
 | [**Gemini 4 Argon: our next era of frontier intelligence**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/) | Blog | 2026-09-30 | - | - | 
 | [**Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.**](https://qwen.ai/blog?id=qwen3.8-omni-flash) | Blog | 2026-09-18 | - | - | 
