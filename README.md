@@ -90,6 +90,7 @@ CVPR 2025, [Paper](https://arxiv.org/pdf/2405.21075.pdf), [Project](https://vide
 | [**GLM-5.4: Toward Generalized Coding with Our First Loop Transformer**](https://z.ai/blog/glm-5.4) | Blog | 2026-11-23 | - | - |
 | [**Qwen4-Max: Your New Teammate Has Arrived**](https://qwen.ai/blog?id=qwen4-max) | Blog | 2026-11-16 | - | - |
 | [**Gemini 4 Carbon: our next frontier model**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | Blog | 2026-10-28 | - | - |
+| ![Star](https://img.shields.io/github/stars/xccElephant/GALA.svg?style=social&label=Star) <br> [**GALA: Geometry-Aware Language Model for Controllable Object Arrangement**](https://arxiv.org/pdf/2610.28280) <br> | SIGGRAPH Asia 2026 | 2026-10-20 | [Github](https://github.com/xccElephant/GALA) | [Project](https://xccelephant.github.io/paper/gala/) |
 | [**Gemini 4 Argon: our next era of frontier intelligence**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/) | Blog | 2026-09-30 | - | - | 
 | [**Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.**](https://qwen.ai/blog?id=qwen3.8-omni-flash) | Blog | 2026-09-18 | - | - | 
 | [**GPT-6 Astra: A new generation of intelligence**](https://openai.com/index/gpt-6-astra/) | Blog | 2026-09-04 | - | - |
@@ -644,6 +645,7 @@ CVPR 2025, [Paper](https://arxiv.org/pdf/2405.21075.pdf), [Project](https://vide
 ## Datasets of Multimodal Instruction Tuning
 | Name | Paper | Link | Notes |
 |:-----|:-----:|:----:|:-----:|
+| **3DISH (GALA)** | [GALA: Geometry-Aware Language Model for Controllable Object Arrangement](https://arxiv.org/pdf/2610.28280) | [Link](https://huggingface.co/datasets/ChuchengXiang/GALA-Dataset) | A multi-source 3D indoor scene instruction-tuning dataset for geometry-aware object arrangement with 500k alignment tasks and 331k autoregressive placement steps |
 | **Inst-IT Dataset** | [Inst-IT: Boosting Multimodal Instance Understanding via Explicit Visual Prompt Instruction Tuning](https://arxiv.org/pdf/2412.03565) | [Link](https://github.com/inst-it/inst-it) | An instruction-tuning dataset which contains fine-grained multi-level annotations for 21k videos and 51k images |
 | **E.T. Instruct 164K** | [E.T. Bench: Towards Open-Ended Event-Level Video-Language Understanding](https://arxiv.org/pdf/2409.18111) | [Link](https://github.com/PolyU-ChenLab/ETBench) | An instruction-tuning dataset for time-sensitive video understanding |
 | **MSQA** | [Multi-modal Situated Reasoning in 3D Scenes](https://arxiv.org/pdf/2409.02389) | [Link](https://msr3d.github.io/) | A large scale dataset for multi-modal situated reasoning in 3D scenes |
